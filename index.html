@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RV32I Assembly Language Assembler">
+  <title>RV32I Assembler - Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" aria-label="RV32I Assembler">
+    <header class="title-bar">RV32I ASSEMBLER</header>
+    <section class="workspace">
+      <div class="pane assembly-pane">
+        <label class="pane-label" for="assembly">Assembly Code:</label>
+        <textarea id="assembly" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Assembly Code"></textarea>
+        <div class="actions">
+          <button id="assemble" type="button">ASSEMBLE</button>
+          <button id="clear" type="button">CLEAR</button>
+        </div>
+      </div>
+      <div class="pane machine-pane">
+        <label class="pane-label" for="machine">Machine Code:</label>
+        <textarea id="machine" readonly spellcheck="false" aria-label="Machine Code output"></textarea>
+      </div>
+    </section>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+  </main>
+  <script src="assembler.js"></script>
+</body>
+</html>

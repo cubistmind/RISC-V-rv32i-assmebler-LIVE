@@ -1,0 +1,86 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: #fff;
+  color: #111;
+  font-family: Georgia, "Times New Roman", serif;
+}
+.app {
+  width: min(100%, 1180px);
+  margin: 0 auto;
+  padding: 18px 30px 24px;
+}
+.title-bar {
+  width: 49%;
+  min-height: 39px;
+  padding: 7px 0 6px;
+  background: #ededed;
+  font-size: 19px;
+  line-height: 26px;
+  font-weight: 700;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, .92fr);
+  gap: 38px;
+  margin-top: 13px;
+  align-items: start;
+}
+.pane { min-width: 0; }
+.pane-label {
+  display: block;
+  width: max-content;
+  min-width: 188px;
+  height: 27px;
+  padding: 2px 0 3px;
+  margin-bottom: 7px;
+  background: #ededed;
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 700;
+}
+textarea {
+  display: block;
+  width: 100%;
+  height: min(56vh, 465px);
+  min-height: 280px;
+  resize: vertical;
+  border: 2px solid #999;
+  border-radius: 0;
+  padding: 5px 6px;
+  background: #fff;
+  color: #111;
+  font: 16px/1.35 Consolas, "Courier New", monospace;
+  outline-offset: 1px;
+  white-space: pre;
+  overflow: auto;
+}
+#machine { background: #f0f0f0; }
+.actions {
+  display: flex;
+  gap: 26px;
+  margin-top: 26px;
+}
+button {
+  width: 162px;
+  height: 45px;
+  border: 2px outset #aaa;
+  border-radius: 0;
+  background: #ededed;
+  color: #111;
+  font: 700 16px Georgia, "Times New Roman", serif;
+  cursor: pointer;
+}
+button:active { border-style: inset; }
+button:focus-visible { outline: 2px solid #245da8; outline-offset: 2px; }
+.status { min-height: 20px; margin-top: 12px; font: 13px Arial, sans-serif; }
+.status.error { color: #b00020; }
+.status.success { color: #176b31; }
+@media (max-width: 760px) {
+  .app { padding: 16px; }
+  .title-bar { width: 100%; }
+  .workspace { grid-template-columns: 1fr; gap: 24px; }
+  textarea { height: 260px; min-height: 200px; }
+  .actions { margin-top: 16px; gap: 12px; }
+  button { width: min(45%, 162px); }
+}
